@@ -1,0 +1,11 @@
+Income,Debt,Payment_History,Age,Employment_Length,Loan_Amount,Credit_Utilization,Creditworthy
+50000,10000,Good,35,10,15000,0.3,Good
+30000,25000,Poor,29,3,20000,0.8,Bad
+80000,20000,Excellent,42,15,30000,0.25,Good
+40000,15000,Fair,31,5,18000,0.6,Bad
+60000,10000,Good,37,8,12000,0.2,Good
+25000,20000,Poor,26,2,15000,0.9,Bad
+90000,25000,Excellent,45,20,25000,0.2,Good
+55000,12000,Fair,33,7,14000,0.4,Bad
+70000,15000,Good,39,12,18000,0.35,Good
+35000,18000,Poor,28,4,16000,0.75,Bad
